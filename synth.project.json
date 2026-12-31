@@ -3,7 +3,7 @@
   "name": "eopsaltria-australis",
   "domain": "biosphere",
   "work_packet": "TW-20",
-  "entity_iri": "https://ecopunk.org/entity/taxa/eopsaltria-australis",
+  "entity_iri": "https://ns.civics.au/ecopunk/entity/taxa/eopsaltria-australis",
   "entry_source": "source/eopsaltria-australis.vibe",
   "actuation_source": "source/actuation.vibe",
   "manifest": "manifest.q42.yaml",

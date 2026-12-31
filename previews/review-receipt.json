@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 188288,
-    "path": "\\\\?\\C:\\github\\eco-intent\\eopsaltria-australis\\dist\\eopsaltria-australis.10d",
+    "path": "\\/?/<workspace>/eco-intent/eopsaltria-australis/dist/eopsaltria-australis.10d",
     "sha256": "f443ed949afa1c6fc2fddb933be3bd09c18aa3f5fc2f71ffe570db8e00d7eb50"
   },
   "textures": {

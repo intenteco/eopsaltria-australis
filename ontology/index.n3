@@ -1,6 +1,6 @@
-@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix eco: <https://ns.civics.au/ecopunk/ontology/biosphere#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 
-<https://ecopunk.org/entity/taxa/eopsaltria-australis> a eco:AvianSpecimen ;
+<https://ns.civics.au/ecopunk/entity/taxa/eopsaltria-australis> a eco:AvianSpecimen ;
     dct:title "Eastern yellow robin (Eopsaltria australis)" ;
-    eco:primaryTaxon <https://ecopunk.org/entity/taxa/eopsaltria-australis#taxon> .
+    eco:primaryTaxon <https://ns.civics.au/ecopunk/entity/taxa/eopsaltria-australis#taxon> .
