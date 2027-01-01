@@ -19,7 +19,7 @@
       0.04801812395453453,
       0.0040200017392635345
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 20,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 11808,
     "vertex_count": 5986,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 188288,
-    "path": "\\/?/<workspace>/eco-intent/eopsaltria-australis/dist/eopsaltria-australis.10d",
-    "sha256": "f443ed949afa1c6fc2fddb933be3bd09c18aa3f5fc2f71ffe570db8e00d7eb50"
+    "bytes": 1790976,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\eopsaltria-australis\\subd\\export\\eopsaltria-australis-pbr.10d",
+    "sha256": "11fa7a3d47d07398d84dd668a2c2b22fe8576206ab105d85767438419bde6979"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 147333,
+      "bytes": 4799846,
       "camera_distance_applied": 0.26495540142059326,
       "camera_distance_requested": 0.26495540142059326,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "411161e167283141bd705d23aa1ef520442b29542a3afabb394f30146f4d8948",
+      "sha256": "dea273d771597457f08eda93635b14314322dfc8f304f87bcd583b2a8d798545",
       "width": 2048
     },
     {
-      "bytes": 188507,
+      "bytes": 4801066,
       "camera_distance_applied": 0.26495540142059326,
       "camera_distance_requested": 0.26495540142059326,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "342879f9d0e8f71603cf46de6ee1240095c60ef09f4c55ed6ee7b202c5b29ac0",
+      "sha256": "42431d90ebe907356332961dcbb2782d718f011eeeba1e0ad40b341ae4a83332",
       "width": 2048
     },
     {
-      "bytes": 174068,
+      "bytes": 4766569,
       "camera_distance_applied": 0.26495540142059326,
       "camera_distance_requested": 0.26495540142059326,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "08ac344303e971819b90c12d3bd0cd474e4778a7370c397d6e8b1f7aec7101d1",
+      "sha256": "f7acf12869044169e425694e364288ae89269140d3dfd6a07396656e5679e678",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-20",
-  "slug": "eopsaltria-australis",
-  "inspected_by_generator": false
+  ]
 }
