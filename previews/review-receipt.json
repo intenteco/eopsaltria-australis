@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1355136,
-    "path": "\\\\?\\C:\\github\\eco-intent\\eopsaltria-australis\\dist\\eopsaltria-australis-pbr.10d",
+    "path": "eopsaltria-australis/dist/eopsaltria-australis-pbr.10d",
     "sha256": "e868efdd5189bf086c93ce8127c4fd25b9c0cc63e980725701e449ec06c077fd"
   },
   "textures": {
     "asset_key": "outputs/eopsaltria-australis-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\eopsaltria-australis\\dist\\eopsaltria-australis.hmc",
+    "hmc_path": "eopsaltria-australis/dist/eopsaltria-australis.hmc",
     "hmc_sha256": "65572e467a815fc2447a91725fb506c20d4e7f261cebdcad147fc34feb93e458",
     "requested": 2,
     "resident": 2
